@@ -11,7 +11,8 @@ Root, and never make users import one under an alias.
 - ren-core's `Root(options)` and `<Root>` start an application root on a graph of
   its own, keyed by the same id. They extend that graph; they do not wrap it.
   The id keys:
-  - storage keys `ren:<id>:*` and lock names;
+  - storage keys `ren:<id>:*` and lock names, and the lock leases
+    `ren-lock:<id>:*` kept in the same storage where there is no lock manager;
   - element ids, through ren-core's `$name`;
   - the host element's `data-ren-root`;
   - events `ren:*` on the host element.
